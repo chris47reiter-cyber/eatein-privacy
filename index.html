@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Datenschutzerklärung – EatEin</title>
+<style>
+  :root {
+    --mint: #4FD1A8;
+    --dark: #1A2422;
+    --cream: #F3EDDA;
+    --text: #1A2422;
+    --muted: #5a6663;
+    --border: #e3e0d6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background: var(--cream);
+  }
+  header {
+    background: var(--dark);
+    color: var(--cream);
+    padding: 32px 24px;
+    border-bottom: 4px solid var(--mint);
+  }
+  header h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 600;
+  }
+  header .brand {
+    display: inline-block;
+    background: var(--mint);
+    color: var(--dark);
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+    background: #fff;
+  }
+  h2 {
+    color: var(--dark);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 8px;
+    margin-top: 36px;
+    font-size: 20px;
+  }
+  h3 {
+    color: var(--dark);
+    margin-top: 24px;
+    font-size: 16px;
+  }
+  p { margin: 12px 0; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  code, .mono {
+    font-family: "SF Mono", Menlo, Consolas, monospace;
+    font-size: 90%;
+    background: #f5f2e8;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+  a {
+    color: #3aa680;
+    text-decoration: none;
+    border-bottom: 1px solid #c5e6d5;
+  }
+  a:hover { border-bottom-color: var(--mint); }
+  .meta {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+  .contact {
+    background: #f9f6ec;
+    border-left: 3px solid var(--mint);
+    padding: 12px 18px;
+    margin: 16px 0;
+    border-radius: 0 6px 6px 0;
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    padding: 24px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <span class="brand">EatEin</span>
+  <h1>Datenschutzerklärung</h1>
+</header>
+
+<main>
+<p class="meta">Stand: Mai 2026</p>
+
+<h2>1. Verantwortlicher</h2>
+<p>Verantwortlicher im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:</p>
+<div class="contact">
+  <strong>Christian Reiter</strong><br>
+  Bgm-Hauzenberger-Str. 8<br>
+  93192 Wald<br>
+  Deutschland<br>
+  E-Mail: <a href="mailto:info@rc-automation.de">info@rc-automation.de</a>
+</div>
+
+<h2>2. Überblick</h2>
+<p>EatEin ist eine mobile Anwendung zur Erfassung von Ernährung, Bewegung und Gewicht. Die App ist datenschutzfreundlich konzipiert: <strong>Alle Nutzerdaten verbleiben standardmäßig auf deinem Gerät</strong>. Es gibt keine Benutzer-Konten, keinen Server, der deine Daten speichert, und keine Tracking-Werkzeuge.</p>
+<p>Bestimmte Funktionen erfordern jedoch die Übermittlung von Daten an externe Dienste – diese Vorgänge sind im Folgenden transparent beschrieben.</p>
+
+<h2>3. Welche Daten werden erfasst?</h2>
+
+<h3>3.1 Auf deinem Gerät gespeicherte Daten</h3>
+<p>Folgende Daten werden ausschließlich lokal auf deinem Gerät gespeichert und nicht ohne dein Zutun übertragen:</p>
+<ul>
+  <li><strong>Profil-Daten:</strong> Name, Größe, Geschlecht, Geburtsjahr, Aktivitätslevel, Kalorien- und Proteinziele, Kochstil, Gewichtsverlauf</li>
+  <li><strong>Mahlzeit-Einträge:</strong> Bezeichnung, Nährwerte, Datum, Uhrzeit, optional Fotos</li>
+  <li><strong>Bewegungs-Einträge:</strong> Aktivitäten, Dauer, Datum, Uhrzeit</li>
+  <li><strong>Rezepte:</strong> Selbst erstellte und importierte Rezepte mit Zutaten und Nährwerten</li>
+  <li><strong>Teller-Profile:</strong> Maße, Beschreibungen, optional Fotos</li>
+  <li><strong>App-Einstellungen:</strong> Erinnerungen, Design, Spracheinstellungen</li>
+</ul>
+<p>Diese Daten werden gelöscht, wenn du die App deinstallierst.</p>
+
+<h3>3.2 Übermittlung an OpenAI (KI-Analyse)</h3>
+<p>Die App nutzt die OpenAI-API zur Analyse von Mahlzeiten. Folgende Daten werden dabei übertragen:</p>
+<ul>
+  <li><strong>Foto-Analyse:</strong> Wenn du ein Foto deiner Mahlzeit, eines Etiketts oder eines leeren Tellers aufnimmst, wird das Bild Base64-kodiert an OpenAI gesendet, um Nährwerte oder eine Beschreibung zu erhalten.</li>
+  <li><strong>Text-Analyse:</strong> Wenn du Mahlzeiten oder Rezepte als Text beschreibst, wird der Text an OpenAI gesendet.</li>
+  <li><strong>Kontext-Informationen:</strong> Mit den Anfragen werden Kontext-Hinweise übermittelt (z. B. dein gewählter Kochstil, der Mahlzeit-Kontext "Kantine"/"Selbstgekocht", Beschreibungen deiner Teller-Profile), damit die KI bessere Schätzungen liefert.</li>
+</ul>
+<p><strong>Wichtig:</strong> Diese Daten werden nur bei der jeweiligen aktiven Nutzung übertragen. Es findet keine Hintergrund-Übermittlung statt.</p>
+<p><strong>Empfänger:</strong> OpenAI, L.L.C., 3180 18th Street, San Francisco, CA 94110, USA</p>
+<p><strong>Datenverarbeitung in den USA:</strong> Die Übertragung erfolgt auf Grundlage von Standardvertragsklauseln gemäß Art. 46 DSGVO. OpenAI ist nach eigenen Angaben EU-DSGVO-konform und speichert API-Eingaben für maximal 30 Tage zur Erkennung von Missbrauch (siehe <a href="https://openai.com/policies/privacy-policy" target="_blank">OpenAI Privacy Policy</a>). OpenAI nutzt API-Inhalte nicht zum Training der Modelle, sofern nicht ausdrücklich eingewilligt wurde.</p>
+<p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Erfüllung der Funktion auf deine Anfrage hin).</p>
+
+<h3>3.3 Apple HealthKit / Health Connect (nur wenn aktiviert)</h3>
+<p>Wenn du in den App-Einstellungen die Verbindung mit Apple HealthKit (iOS) oder Health Connect (Android) aktivierst:</p>
+<ul>
+  <li><strong>Lesen (optional, einzeln aktivierbar):</strong> Die App liest Gewichts-Daten, Schritte, aktive Kalorien und Workouts aus dem jeweiligen Gesundheits-Speicher deines Betriebssystems.</li>
+  <li><strong>Schreiben (optional):</strong> Die App schreibt geloggte Mahlzeiten (mit Nährwerten) und Wiegungen in den Gesundheits-Speicher.</li>
+</ul>
+<p>Diese Synchronisation findet <strong>ausschließlich lokal auf deinem Gerät</strong> statt. Es werden keinerlei Daten an externe Server übertragen.</p>
+<p>Du kannst die Berechtigungen jederzeit in den iOS-Einstellungen (Apple Health) bzw. der Health-Connect-App entziehen. Bereits in den jeweiligen Gesundheitsspeicher geschriebene Daten bleiben dort erhalten und müssen ggf. manuell gelöscht werden.</p>
+<p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO (deine Einwilligung durch Aktivierung der jeweiligen Funktion).</p>
+
+<h3>3.4 Lokale Benachrichtigungen</h3>
+<p>Die App kann dich an Mahlzeiten oder andere Aktionen erinnern. Diese Benachrichtigungen werden <strong>vollständig auf deinem Gerät</strong> erzeugt und nicht über externe Push-Server gesendet.</p>
+
+<h2>4. Welche Daten werden NICHT erfasst?</h2>
+<p>Zur Transparenz: EatEin sammelt KEINE der folgenden Daten:</p>
+<ul>
+  <li>Keine Geräte-Identifikatoren (IDFA, IDFV, Werbe-IDs)</li>
+  <li>Keine Standort-Daten</li>
+  <li>Keine Kontakte, Kalender, Anrufprotokolle</li>
+  <li>Keine Tracking- oder Analyse-Daten (Mixpanel, Google Analytics, Firebase etc.)</li>
+  <li>Keine Crash-Reports an externe Anbieter</li>
+  <li>Keine Server-Logs, Cookies oder Web-Tracking</li>
+  <li>Keine Account-Daten – die App funktioniert ohne Anmeldung</li>
+</ul>
+
+<h2>5. Datenweitergabe an Dritte</h2>
+<p>Außer den in Abschnitt 3.2 (OpenAI) und 3.3 (Apple Health / Health Connect) beschriebenen Übertragungen werden <strong>keine Daten an Dritte weitergegeben</strong>.</p>
+
+<h2>6. Deine Rechte</h2>
+<p>Du hast nach der DSGVO folgende Rechte:</p>
+<ul>
+  <li><strong>Recht auf Auskunft</strong> (Art. 15 DSGVO) – Welche Daten wir verarbeiten</li>
+  <li><strong>Recht auf Berichtigung</strong> (Art. 16 DSGVO) – Korrektur falscher Daten</li>
+  <li><strong>Recht auf Löschung</strong> (Art. 17 DSGVO) – Du kannst alle deine Daten durch Deinstallation der App und der Löschung in Apple Health / Health Connect entfernen</li>
+  <li><strong>Recht auf Einschränkung der Verarbeitung</strong> (Art. 18 DSGVO)</li>
+  <li><strong>Recht auf Datenübertragbarkeit</strong> (Art. 20 DSGVO)</li>
+  <li><strong>Widerspruchsrecht</strong> (Art. 21 DSGVO)</li>
+  <li><strong>Recht auf Beschwerde</strong> bei einer Aufsichtsbehörde (Art. 77 DSGVO), z. B. dem Bayerischen Landesamt für Datenschutzaufsicht (<a href="https://www.lda.bayern.de" target="_blank">www.lda.bayern.de</a>)</li>
+</ul>
+<p>Für Anfragen zu diesen Rechten erreichst du uns unter: <a href="mailto:info@rc-automation.de">info@rc-automation.de</a></p>
+
+<h2>7. Datensicherheit</h2>
+<p>Alle Daten werden mit Standard-Verschlüsselung übertragen (HTTPS/TLS). Lokale Daten auf deinem Gerät unterliegen dem Schutz des jeweiligen Betriebssystems (iOS/Android-App-Sandbox).</p>
+
+<h2>8. Kinder</h2>
+<p>EatEin ist nicht für Kinder unter 13 Jahren bestimmt. Wir erfassen wissentlich keine Daten von Kindern unter 13 Jahren.</p>
+
+<h2>9. Änderungen dieser Datenschutzerklärung</h2>
+<p>Diese Datenschutzerklärung kann bei Änderungen der App oder gesetzlichen Anforderungen aktualisiert werden. Die jeweils aktuelle Version ist unter dieser URL abrufbar.</p>
+
+<h2>10. Kontakt</h2>
+<div class="contact">
+  <strong>Christian Reiter</strong><br>
+  Bgm-Hauzenberger-Str. 8<br>
+  93192 Wald<br>
+  Deutschland<br>
+  E-Mail: <a href="mailto:info@rc-automation.de">info@rc-automation.de</a>
+</div>
+
+</main>
+
+<footer>
+  © 2026 Christian Reiter – EatEin
+</footer>
+
+</body>
+</html>
